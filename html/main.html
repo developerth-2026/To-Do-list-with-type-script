@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Todo App</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+    <main class="app-wrapper">
+        <div class="container py-5">
+            <div class="todo-container mx-auto">
+
+                <!-- Header -->
+                <header class="mb-4">
+                    <span class="app-label">TASK MANAGEMENT</span>
+                    <h1>TaskFlow<span>.</span></h1>
+                    <p>Keep your tasks organized and stay productive.</p>
+                </header>
+
+                <!-- Stats -->
+                <section class="row g-3 mb-4">
+
+                    <div class="col-4">
+                        <div class="stat-card">
+                            <span>Total Tasks</span>
+                            <h3 id="total-count">0</h3>
+                        </div>
+                    </div>
+
+                </section>
+
+                <!-- Add Task -->
+                <section class="add-task-box mb-4">
+
+                    <input
+                        type="text"
+                        id="task-input"
+                        class="form-control"
+                        placeholder="What do you need to do?"
+                    >
+
+                    <button id="add-task-btn" class="btn add-btn">
+                        + Add Task
+                    </button>
+
+                </section>
+
+                <!-- Tasks -->
+                <section class="task-section">
+
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h5>My Tasks</h5>
+                        <span id="task-count">0 Tasks</span>
+                    </div>
+
+                    <div id="task-list">
+
+                        <!-- Tasks will be rendered here by TypeScript -->
+
+                    </div>
+
+                    <div id="empty-state" class="empty-state">
+                        <div class="empty-icon">✓</div>
+                        <h6>No tasks yet!</h6>
+                        <p>Add your first task and get started.</p>
+                    </div>
+
+                </section>
+
+                <!-- Footer -->
+                <footer class="text-center mt-5">
+                    <p>Made with focus by TaskFlow.</p>
+                </footer>
+
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="../ts/main.js"></script>
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
